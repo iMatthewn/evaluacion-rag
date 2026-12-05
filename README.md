@@ -14,6 +14,8 @@ añade la capa de experimentación.
 
 **Demo pública:** [imatthewn.github.io/evaluacion-rag](https://imatthewn.github.io/evaluacion-rag/)
 
+![Portada pública del informe](docs/portada.jpeg)
+
 ## El problema
 
 Construir un RAG es fácil. Saber si el cambio que acabas de hacer lo mejoró, no.
