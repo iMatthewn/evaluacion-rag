@@ -1,0 +1,70 @@
+[project]
+name = "evaluacion-rag"
+version = "0.1.0"
+description = "Banco de evaluación reproducible para sistemas RAG: recuperación, generación, citas, alucinaciones, latencia y coste."
+readme = "README.md"
+authors = [
+    { name = "Matias Caceres" }
+]
+requires-python = ">=3.12,<3.14"
+license = { text = "MIT" }
+keywords = ["rag", "evaluacion", "llm", "alucinaciones", "mlops", "python"]
+dependencies = [
+    "asistente-rag",
+    "matplotlib>=3.11.2",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyyaml>=6.0.4",
+    "rich>=15.0.0",
+    "streamlit>=1.68.0",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+evaluacion-rag = "evaluacion_rag.cli:app"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=6.0",
+    "ruff>=0.8",
+    "types-pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.sources]
+asistente-rag = { git = "https://github.com/iMatthewn/asistente-rag.git", rev = "272f31cdf85d13e601b3fb24f484e7a9ad23d083" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "ASYNC", "S"]
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+"src/evaluacion_rag/report.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unused_ignores = true
+files = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["evaluacion_rag"]
+branch = true

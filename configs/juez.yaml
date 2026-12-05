@@ -1,0 +1,26 @@
+docs: data/raw
+dataset: data/eval/golden.jsonl
+
+indexes:
+  - chunk_size: 900
+    chunk_overlap: 150
+
+models:
+  - provider: ollama
+    model: llama3.1:8b
+    embedding_provider: ollama
+    embedding_model: nomic-embed-text
+
+top_k: [4]
+prompts: [estricto]
+judge: true
+judge_model:
+  provider: ollama
+  model: llama3.1:8b
+  embedding_provider: ollama
+  embedding_model: nomic-embed-text
+  temperature: 0.0
+  max_tokens: 512
+
+cache_dir: data/indexes
+output: reports/juez/sweep.json

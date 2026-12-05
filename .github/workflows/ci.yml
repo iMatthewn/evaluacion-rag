@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  calidad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "latest"
+          enable-cache: true
+
+      - name: Instalar Python 3.12
+        run: uv python install 3.12
+
+      - name: Instalar dependencias
+        run: uv sync --frozen
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Tipos
+        run: uv run mypy
+
+      - name: Tests con cobertura
+        run: uv run pytest --cov=evaluacion_rag --cov-report=term-missing --cov-fail-under=85
+
+      - name: Validar configuración del barrido
+        run: uv run evaluacion-rag barrido --config configs/rapido.yaml --seco
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Construir la imagen
+        run: docker build -t evaluacion-rag:ci .
+
+      - name: Comprobar la CLI dentro de la imagen
+        run: docker run --rm evaluacion-rag:ci --help

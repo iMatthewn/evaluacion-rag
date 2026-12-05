@@ -1,0 +1,1756 @@
+{
+  "generado_en": "2026-12-05T00:07:02+00:00",
+  "dataset": "data\\eval\\golden.jsonl",
+  "documentos": "data\\raw",
+  "runs": [
+    {
+      "id": "c900-o150__ollama-llama3-1-8b__k4__estricto__r1",
+      "indice": {
+        "id": "20a93d01b9d9b79b",
+        "fragmento": 900,
+        "solapamiento": 150
+      },
+      "modelo": {
+        "proveedor": "ollama",
+        "nombre": "llama3.1:8b",
+        "embeddings_proveedor": "ollama",
+        "embeddings_modelo": "nomic-embed-text",
+        "temperatura": 0.0,
+        "max_tokens": 512
+      },
+      "top_k": 4,
+      "prompt": "estricto",
+      "repeticion": 1,
+      "duracion_s": 93.21548660000553,
+      "metricas": {
+        "casos": 10.0,
+        "errores": 0.0,
+        "recall_at_k": 1.0,
+        "mrr": 0.85,
+        "tasa_fuente_correcta": 1.0,
+        "coincidencia_exacta": 0.0,
+        "f1_tokens": 0.3635626294963722,
+        "tasa_negativa": 0.0,
+        "validez_citas": 1.0,
+        "cobertura_citas": 0.9166666666666666,
+        "latencia_media_ms": 9321.427530002256,
+        "latencia_p50_ms": 7978.366700001061,
+        "latencia_p95_ms": 16063.60258001149,
+        "tokens_prompt": 10313.0,
+        "tokens_completion": 702.0,
+        "tokens_totales": 11015.0,
+        "tokens_por_caso": 1101.5,
+        "coste_usd": 0.0,
+        "juez_errores": 0.0
+      },
+      "casos": [
+        {
+          "id": "rag-001",
+          "pregunta": "¿Qué es RAG y qué problema resuelve?",
+          "referencia": "Es un patrón que combina búsqueda con un modelo de lenguaje para responder usando documentos recuperados, y resuelve el conocimiento congelado, los datos privados y las alucinaciones.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "RAG (Retrieval-Augmented Generation) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje [1]. Ataca tres limitaciones prácticas de los modelos de lenguaje: su conocimiento se congela en la fecha de entrenamiento, no conoce documentos privados de una organización y puede inventar datos cuando no sabe algo [1].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2827,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3837,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.402,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4141,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.41463414634146345,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 21608.583400011412,
+            "tokens_prompt": 968,
+            "tokens_completion": 89,
+            "tokens_totales": 1057,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-002",
+          "pregunta": "¿Qué componentes tiene un sistema RAG?",
+          "referencia": "Ingesta, fragmentación, embeddings, base vectorial, recuperación y generación.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "Un sistema RAG tiene los siguientes componentes [1]: ingesta, fragmentación, embeddings, base vectorial, recuperación y generación. Además, se menciona que estos componentes están descritos en el documento \"Componentes 1\" de la fuente [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2468,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3382,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3388,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3623,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.3902439024390244,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 9286.403800011612,
+            "tokens_prompt": 1130,
+            "tokens_completion": 59,
+            "tokens_totales": 1189,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-003",
+          "pregunta": "¿Qué es un embedding?",
+          "referencia": "Una representación vectorial de un texto que permite medir similitud semántica.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "Un embedding es una representación vectorial de un texto, que convierte una frase, un párrafo o un documento en una lista de números de dimensión fija [1]. Los textos con significado parecido quedan cerca en el espacio vectorial y la distancia más usada es la similitud coseno [1].",
+          "fuentes": [
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2201,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3143,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.347,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3676,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.2711864406779661,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7975.615600007586,
+            "tokens_prompt": 966,
+            "tokens_completion": 73,
+            "tokens_totales": 1039,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-004",
+          "pregunta": "¿Para qué sirve el solapamiento entre fragmentos?",
+          "referencia": "Para evitar cortar una idea en la frontera entre dos fragmentos.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "El solapamiento entre fragmentos evita cortar una idea justo en la frontera, garantizando que al menos uno de los dos contenga la idea completa [3]. Esto se debe a que un fragmento demasiado pequeño puede perder la idea completa y uno demasiado grande diluye la señal y mete ruido en el contexto [3].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3036,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3176,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3293,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3359,
+              "fragmento": "Enviar diez fragmentos en lugar de cuatro multiplica los tokens de entrada. Por eso `top_k` y el tamaño de fragmento son decisiones económicas, no solo de calidad. ## Seguridad Los documentos son datos no confiables. Un PDF puede contener instrucciones diseñadas para manipular al…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.28125,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7661.165700003039,
+            "tokens_prompt": 917,
+            "tokens_completion": 75,
+            "tokens_totales": 992,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-005",
+          "pregunta": "¿Qué mide recall@k?",
+          "referencia": "La proporción de preguntas en las que la fuente correcta aparece entre los k fragmentos recuperados.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "La métrica Recall@k mide la proporción de preguntas en las que la fuente correcta aparece entre los `k` fragmentos recuperados [1]. Es la métrica más importante al principio, porque mide si el sistema tiene acceso a la información necesaria [1].",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3733,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3814,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4111,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.4123,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5614035087719299,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 9068.027799992706,
+            "tokens_prompt": 1131,
+            "tokens_completion": 65,
+            "tokens_totales": 1196,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-006",
+          "pregunta": "¿Qué mide el MRR?",
+          "referencia": "El promedio del inverso de la posición de la primera fuente relevante.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "El MRR (Mean Reciprocal Rank) mide el promedio del inverso de la posición de la primera fuente relevante [1]. Si la fuente correcta aparece primera, aporta 1; si aparece tercera, aporta 1/3. Premia ordenar bien, no solo encontrar [1].",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4369,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4478,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4659,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.4615384615384615,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.6666666666666666,
+            "negativa": false,
+            "latencia_ms": 7981.117799994536,
+            "tokens_prompt": 964,
+            "tokens_completion": 75,
+            "tokens_totales": 1039,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-007",
+          "pregunta": "¿Cómo se detecta una alucinación en RAG?",
+          "referencia": "Comprobando cada afirmación contra los fragmentos recuperados y marcando las que no tienen soporte.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "Una alucinación en RAG se detecta comprobando cada afirmación contra los fragmentos recuperados, con un evaluador humano o con un modelo juez que reciba únicamente el contexto [3]. También es conveniente medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3175,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.35,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3999,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4145,
+              "fragmento": "Si una afirmación no tiene soporte, se marca como alucinación. También conviene medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus: un sistema que inventa en ese caso es peor que uno que admite el límite. ## El golden set Un golden set es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.28571428571428575,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 8094.104499992682,
+            "tokens_prompt": 1094,
+            "tokens_completion": 77,
+            "tokens_totales": 1171,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-008",
+          "pregunta": "¿Por qué cambiar el modelo de embeddings obliga a reconstruir el índice?",
+          "referencia": "Porque los vectores de modelos distintos no son comparables entre sí.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "El cambio de modelo de embeddings obliga a reconstruir el índice completo porque los vectores de modelos distintos no son comparables entre sí [1]. Esto se debe a que cada modelo convierte los fragmentos en vectores numéricos de manera diferente, lo que hace que sean incompatibles entre sí.",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.1633,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2184,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2867,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2982,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.37288135593220334,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.5,
+            "negativa": false,
+            "latencia_ms": 7686.822999996366,
+            "tokens_prompt": 970,
+            "tokens_completion": 68,
+            "tokens_totales": 1038,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-009",
+          "pregunta": "¿Qué es un ataque de inyección de prompt en un RAG?",
+          "referencia": "Un documento que contiene instrucciones diseñadas para manipular al modelo.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Un ataque de inyección de prompt en un RAG ocurre cuando el sistema se vulnera a instrucciones maliciosas en el corpus, lo que puede llevar a respuestas incorrectas o dañinas [4]. Esto es uno de los límites importantes de un RAG, junto con la calidad de la recuperación y la generación [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2729,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3671,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3691,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.375,
+              "fragmento": "También permite actualizar el conocimiento sin reentrenar. Sus límites son igual de importantes: si la recuperación falla, el modelo no puede responder bien; si los fragmentos están mal cortados, se pierde contexto; y si el corpus contiene instrucciones maliciosas, el sistema es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.0967741935483871,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 6076.972900002147,
+            "tokens_prompt": 1032,
+            "tokens_completion": 77,
+            "tokens_totales": 1109,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-010",
+          "pregunta": "¿Cuál es el presupuesto de latencia habitual en el percentil 95?",
+          "referencia": "Responder en menos de tres segundos en el percentil 95.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "El presupuesto de latencia habitual en el percentil 95 es responder en menos de tres segundos [1]. La generación domina el tiempo y la búsqueda suele ser de milisegundos [1].",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.2952,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3947,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4022,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7775.460800010478,
+            "tokens_prompt": 1141,
+            "tokens_completion": 44,
+            "tokens_totales": 1185,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "c900-o150__ollama-llama3-1-8b__k4__conciso__r1",
+      "indice": {
+        "id": "20a93d01b9d9b79b",
+        "fragmento": 900,
+        "solapamiento": 150
+      },
+      "modelo": {
+        "proveedor": "ollama",
+        "nombre": "llama3.1:8b",
+        "embeddings_proveedor": "ollama",
+        "embeddings_modelo": "nomic-embed-text",
+        "temperatura": 0.0,
+        "max_tokens": 512
+      },
+      "top_k": 4,
+      "prompt": "conciso",
+      "repeticion": 1,
+      "duracion_s": 68.92078779998701,
+      "metricas": {
+        "casos": 10.0,
+        "errores": 0.0,
+        "recall_at_k": 1.0,
+        "mrr": 0.85,
+        "tasa_fuente_correcta": 1.0,
+        "coincidencia_exacta": 0.0,
+        "f1_tokens": 0.5049664705723829,
+        "tasa_negativa": 0.0,
+        "validez_citas": 1.0,
+        "cobertura_citas": 1.0,
+        "latencia_media_ms": 6891.978720002226,
+        "latencia_p50_ms": 7137.31650000409,
+        "latencia_p95_ms": 8700.87019499988,
+        "tokens_prompt": 10063.0,
+        "tokens_completion": 525.0,
+        "tokens_totales": 10588.0,
+        "tokens_por_caso": 1058.8,
+        "coste_usd": 0.0,
+        "juez_errores": 0.0
+      },
+      "casos": [
+        {
+          "id": "rag-001",
+          "pregunta": "¿Qué es RAG y qué problema resuelve?",
+          "referencia": "Es un patrón que combina búsqueda con un modelo de lenguaje para responder usando documentos recuperados, y resuelve el conocimiento congelado, los datos privados y las alucinaciones.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "La generación aumentada por recuperación (RAG) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje, atacando tres limitaciones prácticas: conocimiento congelado en la fecha de entrenamiento, falta de acceso a documentos privados y inventar datos cuando no se sabe algo [1].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2827,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3837,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.402,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4141,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.45333333333333337,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 8622.172400006093,
+            "tokens_prompt": 943,
+            "tokens_completion": 79,
+            "tokens_totales": 1022,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-002",
+          "pregunta": "¿Qué componentes tiene un sistema RAG?",
+          "referencia": "Ingesta, fragmentación, embeddings, base vectorial, recuperación y generación.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "Un sistema RAG tiene los siguientes componentes: ingesta, fragmentación, embeddings, base vectorial, recuperación y generación [1], [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2468,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3382,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3388,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3623,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.6399999999999999,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 6945.007200003602,
+            "tokens_prompt": 1105,
+            "tokens_completion": 34,
+            "tokens_totales": 1139,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-003",
+          "pregunta": "¿Qué es un embedding?",
+          "referencia": "Una representación vectorial de un texto que permite medir similitud semántica.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "Un embedding es una representación vectorial de un texto, que convierte una frase, párrafo o documento en una lista de números de dimensión fija [1]. La distancia más usada para medir la similitud entre embeddings es la similitud coseno [1].",
+          "fuentes": [
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2201,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3143,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.347,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3676,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.35294117647058826,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7329.625800004578,
+            "tokens_prompt": 941,
+            "tokens_completion": 63,
+            "tokens_totales": 1004,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-004",
+          "pregunta": "¿Para qué sirve el solapamiento entre fragmentos?",
+          "referencia": "Para evitar cortar una idea en la frontera entre dos fragmentos.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "El solapamiento entre fragmentos evita cortar una idea justo en la frontera, garantizando que al menos uno de los dos contenga la idea completa [3].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3036,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3176,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3293,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3359,
+              "fragmento": "Enviar diez fragmentos en lugar de cuatro multiplica los tokens de entrada. Por eso `top_k` y el tamaño de fragmento son decisiones económicas, no solo de calidad. ## Seguridad Los documentos son datos no confiables. Un PDF puede contener instrucciones diseñadas para manipular al…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 5472.807500002091,
+            "tokens_prompt": 892,
+            "tokens_completion": 37,
+            "tokens_totales": 929,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-005",
+          "pregunta": "¿Qué mide recall@k?",
+          "referencia": "La proporción de preguntas en las que la fuente correcta aparece entre los k fragmentos recuperados.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "La métrica Recall@k mide la proporción de preguntas en las que la fuente correcta aparece entre los k fragmentos recuperados [1]. Es la métrica más importante al principio, porque mide si el sistema tiene acceso a la información necesaria [1].",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3733,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3814,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4111,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.4123,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5614035087719299,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 8765.259299994796,
+            "tokens_prompt": 1106,
+            "tokens_completion": 63,
+            "tokens_totales": 1169,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-006",
+          "pregunta": "¿Qué mide el MRR?",
+          "referencia": "El promedio del inverso de la posición de la primera fuente relevante.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "El MRR (Mean Reciprocal Rank) mide el promedio del inverso de la posición de la primera fuente relevante [1]. Es decir, si la fuente correcta aparece primera, aporta 1; si aparece tercera, aporta 1/3 [4].",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4369,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4478,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4659,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7498.265800008085,
+            "tokens_prompt": 939,
+            "tokens_completion": 68,
+            "tokens_totales": 1007,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-007",
+          "pregunta": "¿Cómo se detecta una alucinación en RAG?",
+          "referencia": "Comprobando cada afirmación contra los fragmentos recuperados y marcando las que no tienen soporte.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "Una alucinación en RAG se detecta comprobando cada afirmación contra los fragmentos recuperados, con un evaluador humano o con un modelo juez que reciba únicamente el contexto [3]. También es conveniente medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3175,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.35,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3999,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4145,
+              "fragmento": "Si una afirmación no tiene soporte, se marca como alucinación. También conviene medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus: un sistema que inventa en ese caso es peor que uno que admite el límite. ## El golden set Un golden set es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.28571428571428575,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7925.482899998315,
+            "tokens_prompt": 1069,
+            "tokens_completion": 77,
+            "tokens_totales": 1146,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-008",
+          "pregunta": "¿Por qué cambiar el modelo de embeddings obliga a reconstruir el índice?",
+          "referencia": "Porque los vectores de modelos distintos no son comparables entre sí.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Los vectores de modelos distintos no son comparables entre sí, por lo que se debe reconstruir el índice completo [1].",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.1633,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2184,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2867,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2982,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.6451612903225806,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 5596.474600009969,
+            "tokens_prompt": 945,
+            "tokens_completion": 31,
+            "tokens_totales": 976,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-009",
+          "pregunta": "¿Qué es un ataque de inyección de prompt en un RAG?",
+          "referencia": "Un documento que contiene instrucciones diseñadas para manipular al modelo.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Un ataque de inyección de prompt en un RAG ocurre cuando el corpus contiene instrucciones maliciosas que se utilizan para manipular la respuesta del modelo, lo que puede llevar a vulnerabilidades en el sistema [4].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2729,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3671,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3691,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.375,
+              "fragmento": "También permite actualizar el conocimiento sin reentrenar. Sus límites son igual de importantes: si la recuperación falla, el modelo no puede responder bien; si los fragmentos están mal cortados, se pierde contexto; y si el corpus contiene instrucciones maliciosas, el sistema es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.3111111111111111,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 4557.279399989056,
+            "tokens_prompt": 1007,
+            "tokens_completion": 52,
+            "tokens_totales": 1059,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-010",
+          "pregunta": "¿Cuál es el presupuesto de latencia habitual en el percentil 95?",
+          "referencia": "Responder en menos de tres segundos en el percentil 95.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Un presupuesto habitual es responder en menos de tres segundos en el percentil 95 [1].",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.2952,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3947,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4022,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.8,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 6207.412300005672,
+            "tokens_prompt": 1116,
+            "tokens_completion": 21,
+            "tokens_totales": 1137,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "c900-o150__ollama-llama3-1-8b__k4__abierto__r1",
+      "indice": {
+        "id": "20a93d01b9d9b79b",
+        "fragmento": 900,
+        "solapamiento": 150
+      },
+      "modelo": {
+        "proveedor": "ollama",
+        "nombre": "llama3.1:8b",
+        "embeddings_proveedor": "ollama",
+        "embeddings_modelo": "nomic-embed-text",
+        "temperatura": 0.0,
+        "max_tokens": 512
+      },
+      "top_k": 4,
+      "prompt": "abierto",
+      "repeticion": 1,
+      "duracion_s": 102.70288179999625,
+      "metricas": {
+        "casos": 10.0,
+        "errores": 0.0,
+        "recall_at_k": 1.0,
+        "mrr": 0.85,
+        "tasa_fuente_correcta": 1.0,
+        "coincidencia_exacta": 0.0,
+        "f1_tokens": 0.30571486692130845,
+        "tasa_negativa": 0.0,
+        "validez_citas": 1.0,
+        "cobertura_citas": 0.7333333333333333,
+        "latencia_media_ms": 10270.152899996901,
+        "latencia_p50_ms": 8602.109200000996,
+        "latencia_p95_ms": 17724.308254999778,
+        "tokens_prompt": 9863.0,
+        "tokens_completion": 1129.0,
+        "tokens_totales": 10992.0,
+        "tokens_por_caso": 1099.2,
+        "coste_usd": 0.0,
+        "juez_errores": 0.0
+      },
+      "casos": [
+        {
+          "id": "rag-001",
+          "pregunta": "¿Qué es RAG y qué problema resuelve?",
+          "referencia": "Es un patrón que combina búsqueda con un modelo de lenguaje para responder usando documentos recuperados, y resuelve el conocimiento congelado, los datos privados y las alucinaciones.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "Según [1], RAG (Retrieval-Augmented Generation) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje, lo que permite buscar fragmentos relevantes en una colección de documentos y luego entregar esos fragmentos al modelo como contexto.\n\nRAG ataca tres limitaciones prácticas de los modelos de lenguaje: su conocimiento se congela en la fecha de entrenamiento [1], no conoce documentos privados de una organización y puede inventar datos cuando no sabe algo.",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2827,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3837,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.402,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4141,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.34615384615384615,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 10723.989499994786,
+            "tokens_prompt": 923,
+            "tokens_completion": 120,
+            "tokens_totales": 1043,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-002",
+          "pregunta": "¿Qué componentes tiene un sistema RAG?",
+          "referencia": "Ingesta, fragmentación, embeddings, base vectorial, recuperación y generación.",
+          "fuente_esperada": "01-que-es-rag.md",
+          "respuesta": "Un sistema RAG tiene los siguientes componentes:\n\n1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto) [4].\n2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable [4].\n3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico [4].\n4. **Base vectorial**: los vectores se guardan en un índice que permite búsquedas por similitud [4].\n5. **Recuperación**: la pregunta también se convierte en vector y se buscan los fragmentos más cercanos [4].\n6. **Generación**: el modelo recibe la pregunta y los fragmentos recuperados, y responde citando las fuentes [4].\n\nAdemás, un sistema RAG puede tener otros componentes como la caché de preguntas frecuentes y la limitación del número de fragmentos enviados al modelo para reducir la latencia. [2]",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2468,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3382,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3388,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3623,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.12030075187969924,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.5,
+            "negativa": false,
+            "latencia_ms": 17503.222500003176,
+            "tokens_prompt": 1085,
+            "tokens_completion": 219,
+            "tokens_totales": 1304,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-003",
+          "pregunta": "¿Qué es un embedding?",
+          "referencia": "Una representación vectorial de un texto que permite medir similitud semántica.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "Un embedding es una representación vectorial de un texto [1]. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial [1].",
+          "fuentes": [
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2201,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3143,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.347,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3676,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.2545454545454546,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7418.865299987374,
+            "tokens_prompt": 921,
+            "tokens_completion": 65,
+            "tokens_totales": 986,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-004",
+          "pregunta": "¿Para qué sirve el solapamiento entre fragmentos?",
+          "referencia": "Para evitar cortar una idea en la frontera entre dos fragmentos.",
+          "fuente_esperada": "02-embeddings-y-recuperacion.md",
+          "respuesta": "El solapamiento entre fragmentos consecutivos evita cortar una idea justo en la frontera, garantizando que al menos uno de los dos contenga la idea completa [3]. Esto se debe a que un fragmento demasiado grande diluye la señal y mete ruido en el contexto, mientras que uno demasiado pequeño pierde la idea completa [3].",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3036,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3176,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3293,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3359,
+              "fragmento": "Enviar diez fragmentos en lugar de cuatro multiplica los tokens de entrada. Por eso `top_k` y el tamaño de fragmento son decisiones económicas, no solo de calidad. ## Seguridad Los documentos son datos no confiables. Un PDF puede contener instrucciones diseñadas para manipular al…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.2769230769230769,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7786.71729999769,
+            "tokens_prompt": 872,
+            "tokens_completion": 80,
+            "tokens_totales": 952,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-005",
+          "pregunta": "¿Qué mide recall@k?",
+          "referencia": "La proporción de preguntas en las que la fuente correcta aparece entre los k fragmentos recuperados.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "La métrica **Recall@k** mide la proporción de preguntas en las que la fuente correcta aparece entre los `k` fragmentos recuperados [1]. Es decir, es una medida del número de veces que se recupera la respuesta correcta dentro de los primeros `k` resultados de la búsqueda.",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3733,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.3814,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4111,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.4123,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5161290322580645,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.5,
+            "negativa": false,
+            "latencia_ms": 9336.470800000825,
+            "tokens_prompt": 1086,
+            "tokens_completion": 74,
+            "tokens_totales": 1160,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-006",
+          "pregunta": "¿Qué mide el MRR?",
+          "referencia": "El promedio del inverso de la posición de la primera fuente relevante.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "El MRR (Mean Reciprocal Rank) mide el promedio del inverso de la posición de la primera fuente relevante [1]. Si la fuente correcta aparece primera, aporta 1; si aparece tercera, aporta 1/3. Premia ordenar bien, no solo encontrar [1].",
+          "fuentes": [
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4369,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4478,
+              "fragmento": "La recuperación es la etapa que más impacta la calidad final. Si el fragmento correcto no está entre los recuperados, el mejor modelo del mundo no podrá responder con fundamento."
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4659,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.4615384615384615,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.6666666666666666,
+            "negativa": false,
+            "latencia_ms": 7867.747600001167,
+            "tokens_prompt": 919,
+            "tokens_completion": 75,
+            "tokens_totales": 994,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-007",
+          "pregunta": "¿Cómo se detecta una alucinación en RAG?",
+          "referencia": "Comprobando cada afirmación contra los fragmentos recuperados y marcando las que no tienen soporte.",
+          "fuente_esperada": "03-evaluacion-de-rag.md",
+          "respuesta": "La forma más robusta para detectar alucinaciones en RAG es comprobar cada afirmación contra los fragmentos recuperados, con un evaluador humano o con un modelo juez que reciba únicamente el contexto [4]. También se puede medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus, ya que un sistema que inventa en ese caso es peor que uno que admite el límite [4].\n\nAdemás, se recomienda utilizar un golden set, que es un conjunto de preguntas con su respuesta de referencia y la fuente esperada, para medir la tasa de alucinación. Un golden set debe cubrir preguntas fáciles, preguntas que cruzan dos documentos y preguntas cuya respuesta no está en el corpus [4]. Con 30 a 100 casos bien elegidos se toman decisiones de configuración mucho mejor que con impresiones subjetivas [4].\n\nEs importante destacar que la tasa de alucinaciones es una métrica clave para evaluar la fidelidad del sistema RAG, y su medición requiere un golden set adecuado.",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.3175,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.35,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3999,
+              "fragmento": "## Métricas de generación - **Exact match**: coincidencia exacta con la respuesta de referencia, tras normalizar mayúsculas y puntuación. Es estricta y poco útil para respuestas largas. - **F1 por tokens**: solapamiento de palabras entre la respuesta y la referencia. Más tolerant…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.4145,
+              "fragmento": "Si una afirmación no tiene soporte, se marca como alucinación. También conviene medir cuántas veces el sistema responde \"no lo sé\" cuando la respuesta no está en el corpus: un sistema que inventa en ese caso es peor que uno que admite el límite. ## El golden set Un golden set es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.1,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.6666666666666666,
+            "negativa": false,
+            "latencia_ms": 17905.196599996998,
+            "tokens_prompt": 1049,
+            "tokens_completion": 252,
+            "tokens_totales": 1301,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-008",
+          "pregunta": "¿Por qué cambiar el modelo de embeddings obliga a reconstruir el índice?",
+          "referencia": "Porque los vectores de modelos distintos no son comparables entre sí.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Según [1], cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí.\n\nAdemás, según [2], la distancia más usada para calcular similitud es la similitud coseno, que mide el ángulo entre dos vectores e ignora su magnitud. Esto implica que los vectores deben ser calculados con el mismo modelo de embeddings para poder compararlos.\n\nPor lo tanto, cambiar el modelo de embeddings obliga a reconstruir el índice completo porque los nuevos vectores no son comparables con los anteriores.",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.1633,
+              "fragmento": "Cambiar de modelo de embeddings obliga a reconstruir el índice completo, porque los vectores de modelos distintos no son comparables entre sí. Un panel de monitoreo sano incluye latencia p50 y p95, coste por consulta, tasa de \"no lo sé\", feedback del usuario y porcentaje de respu…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.2184,
+              "fragmento": "# Embeddings y recuperación Un embedding es una representación vectorial de un texto. El modelo de embeddings convierte una frase, un párrafo o un documento en una lista de números de dimensión fija, de modo que textos con significado parecido quedan cerca en el espacio vectorial…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2867,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2982,
+              "fragmento": "## Componentes 1. **Ingesta**: se leen los documentos en bruto (PDF, Markdown, HTML, texto). 2. **Fragmentación**: cada documento se divide en trozos o *chunks* de tamaño manejable. 3. **Embeddings**: un modelo convierte cada fragmento en un vector numérico. 4. **Base vectorial**…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.21782178217821782,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.5,
+            "negativa": false,
+            "latencia_ms": 11637.331499994616,
+            "tokens_prompt": 925,
+            "tokens_completion": 139,
+            "tokens_totales": 1064,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-009",
+          "pregunta": "¿Qué es un ataque de inyección de prompt en un RAG?",
+          "referencia": "Un documento que contiene instrucciones diseñadas para manipular al modelo.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Un ataque de inyección de prompt en un RAG se refiere a que el corpus contiene instrucciones maliciosas, lo que hace que el sistema sea vulnerable a dicha inyección [4]. Esto puede llevar a que el modelo genere respuestas incorrectas o dañinas.",
+          "fuentes": [
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.2729,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.3671,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3691,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.375,
+              "fragmento": "También permite actualizar el conocimiento sin reentrenar. Sus límites son igual de importantes: si la recuperación falla, el modelo no puede responder bien; si los fragmentos están mal cortados, se pierde contexto; y si el corpus contiene instrucciones maliciosas, el sistema es …"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.1923076923076923,
+            "recall_at_k": 1.0,
+            "rr": 0.5,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 0.5,
+            "negativa": false,
+            "latencia_ms": 5250.85979999858,
+            "tokens_prompt": 987,
+            "tokens_completion": 64,
+            "tokens_totales": 1051,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        },
+        {
+          "id": "rag-010",
+          "pregunta": "¿Cuál es el presupuesto de latencia habitual en el percentil 95?",
+          "referencia": "Responder en menos de tres segundos en el percentil 95.",
+          "fuente_esperada": "04-produccion-y-costes.md",
+          "respuesta": "Según [1] Producción, latencia y costes (04-produccion-y-costes.md), un presupuesto habitual es responder en menos de tres segundos en el percentil 95.",
+          "fuentes": [
+            {
+              "titulo": "Producción, latencia y costes",
+              "fuente": "04-produccion-y-costes.md",
+              "pagina": null,
+              "distancia": 0.2952,
+              "fragmento": "# Producción, latencia y costes Un RAG de demo y un RAG de producción se diferencian en cuatro cosas: latencia, coste, seguridad y mantenimiento del índice. ## Latencia La latencia total se descompone en tres tramos: embedding de la pregunta, búsqueda vectorial y generación. La b…"
+            },
+            {
+              "titulo": "Evaluación de un sistema RAG",
+              "fuente": "03-evaluacion-de-rag.md",
+              "pagina": null,
+              "distancia": 0.3947,
+              "fragmento": "# Evaluación de un sistema RAG Evaluar RAG exige separar dos preguntas: ¿recuperé los documentos correctos? y ¿generé una respuesta correcta y fiel a esos documentos? Un sistema puede fallar en cualquiera de las dos etapas, y confundirlas lleva a optimizar la parte equivocada. ##…"
+            },
+            {
+              "titulo": "¿Qué es RAG?",
+              "fuente": "01-que-es-rag.md",
+              "pagina": null,
+              "distancia": 0.4022,
+              "fragmento": "# ¿Qué es RAG? La generación aumentada por recuperación (RAG, por *Retrieval-Augmented Generation*) es un patrón de arquitectura que combina un motor de búsqueda con un modelo de lenguaje. En lugar de pedirle al modelo que responda solo con lo que aprendió durante su entrenamient…"
+            },
+            {
+              "titulo": "Embeddings y recuperación",
+              "fuente": "02-embeddings-y-recuperacion.md",
+              "pagina": null,
+              "distancia": 0.4049,
+              "fragmento": "## Búsqueda La búsqueda vectorial devuelve los `k` fragmentos más similares a la pregunta. Ese parámetro se llama `top_k` y es una decisión de ingeniería: un `k` pequeño da contexto preciso pero puede omitir la respuesta; un `k` grande aumenta la probabilidad de incluirla pero ta…"
+            }
+          ],
+          "metricas": {
+            "coincidencia_exacta": 0.0,
+            "f1_tokens": 0.5714285714285715,
+            "recall_at_k": 1.0,
+            "rr": 1.0,
+            "fuente_en_contexto": 1.0,
+            "validez_citas": 1.0,
+            "cobertura_citas": 1.0,
+            "negativa": false,
+            "latencia_ms": 7271.128099993803,
+            "tokens_prompt": 1096,
+            "tokens_completion": 41,
+            "tokens_totales": 1137,
+            "coste_usd": 0.0
+          },
+          "juez": null,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

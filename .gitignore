@@ -1,0 +1,27 @@
+# Entornos y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Secretos
+.env
+.env.local
+.env.*.local
+
+# Artefactos locales
+data/indexes/
+data/chroma/
+reports/rapido/
+reports/probar-qwen/
+reports/logs/
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

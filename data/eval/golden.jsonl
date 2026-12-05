@@ -1,0 +1,10 @@
+{"id": "rag-001", "question": "¿Qué es RAG y qué problema resuelve?", "reference": "Es un patrón que combina búsqueda con un modelo de lenguaje para responder usando documentos recuperados, y resuelve el conocimiento congelado, los datos privados y las alucinaciones.", "source": "01-que-es-rag.md"}
+{"id": "rag-002", "question": "¿Qué componentes tiene un sistema RAG?", "reference": "Ingesta, fragmentación, embeddings, base vectorial, recuperación y generación.", "source": "01-que-es-rag.md"}
+{"id": "rag-003", "question": "¿Qué es un embedding?", "reference": "Una representación vectorial de un texto que permite medir similitud semántica.", "source": "02-embeddings-y-recuperacion.md"}
+{"id": "rag-004", "question": "¿Para qué sirve el solapamiento entre fragmentos?", "reference": "Para evitar cortar una idea en la frontera entre dos fragmentos.", "source": "02-embeddings-y-recuperacion.md"}
+{"id": "rag-005", "question": "¿Qué mide recall@k?", "reference": "La proporción de preguntas en las que la fuente correcta aparece entre los k fragmentos recuperados.", "source": "03-evaluacion-de-rag.md"}
+{"id": "rag-006", "question": "¿Qué mide el MRR?", "reference": "El promedio del inverso de la posición de la primera fuente relevante.", "source": "03-evaluacion-de-rag.md"}
+{"id": "rag-007", "question": "¿Cómo se detecta una alucinación en RAG?", "reference": "Comprobando cada afirmación contra los fragmentos recuperados y marcando las que no tienen soporte.", "source": "03-evaluacion-de-rag.md"}
+{"id": "rag-008", "question": "¿Por qué cambiar el modelo de embeddings obliga a reconstruir el índice?", "reference": "Porque los vectores de modelos distintos no son comparables entre sí.", "source": "04-produccion-y-costes.md"}
+{"id": "rag-009", "question": "¿Qué es un ataque de inyección de prompt en un RAG?", "reference": "Un documento que contiene instrucciones diseñadas para manipular al modelo.", "source": "04-produccion-y-costes.md"}
+{"id": "rag-010", "question": "¿Cuál es el presupuesto de latencia habitual en el percentil 95?", "reference": "Responder en menos de tres segundos en el percentil 95.", "source": "04-produccion-y-costes.md"}

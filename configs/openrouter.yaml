@@ -1,0 +1,22 @@
+docs: data/raw
+dataset: data/eval/golden.jsonl
+
+indexes:
+  - chunk_size: 900
+    chunk_overlap: 150
+
+models:
+  - provider: openrouter
+    model: openai/gpt-4o-mini
+    embedding_provider: ollama
+    embedding_model: nomic-embed-text
+    input_price_per_million: 0.15
+    output_price_per_million: 0.60
+
+top_k: [4]
+prompts: [estricto]
+judge: false
+max_cases: 3
+
+cache_dir: data/indexes
+output: reports/openrouter/sweep.json
