@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluación RAG — Proyecto 2</title>
+<style>
+  :root { color-scheme: light; --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --accent:#2563eb; --bg:#f8fafc; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 980px; margin: 0 auto; padding: 64px 24px 80px; }
+  .eyebrow { color:var(--accent); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
+  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height:1.1; letter-spacing:-0.03em; margin:12px 0 16px; }
+  p.lead { color:var(--muted); font-size:1.08rem; max-width: 70ch; }
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:16px; margin:36px 0; }
+  a.card { display:block; background:white; border:1px solid var(--line); border-radius:16px; padding:22px; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+  a.card:hover { border-color:var(--accent); transform:translateY(-2px); }
+  .card span { color:var(--muted); font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; }
+  .card strong { display:block; font-size:1.15rem; margin:8px 0 6px; }
+  .card p { margin:0; color:var(--muted); font-size:.9rem; }
+  .stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap:12px; margin:36px 0; }
+  .stat { background:white; border:1px solid var(--line); border-radius:14px; padding:16px; }
+  .stat span { display:block; color:var(--muted); font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; }
+  .stat strong { display:block; font-size:1.6rem; margin-top:4px; }
+  footer { margin-top:48px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:20px; }
+  a { color:var(--accent); }
+  code { font-family: ui-monospace, "Cascadia Code", monospace; font-size:.85em; }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Proyecto 2 · Portafolio de IA</p>
+  <h1>Evaluación RAG</h1>
+  <p class="lead">
+    Banco reproducible para comparar configuraciones de un sistema RAG. Mide
+    recuperación, generación, citas, alucinaciones, latencia y coste, y publica
+    cada respuesta para que se pueda auditar. Construido sobre
+    <a href="https://github.com/iMatthewn/asistente-rag">asistente-rag</a>.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><span>Mejor F1</span><strong>43.1 %</strong></div>
+    <div class="stat"><span>Recall@k</span><strong>100 %</strong></div>
+    <div class="stat"><span>p95 más bajo</span><strong>8.79 s</strong></div>
+    <div class="stat"><span>Alucinación</span><strong>20.0 %</strong></div>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="reports/principal/index.html">
+      <span>Informe</span>
+      <strong>Modelos y top_k</strong>
+      <p>Dos modelos × tres valores de k, con métricas de recuperación, citas y latencia.</p>
+    </a>
+    <a class="card" href="reports/prompts/index.html">
+      <span>Informe</span>
+      <strong>Prompts</strong>
+      <p>El mismo modelo e índice con tres instrucciones: conciso, estricto y abierto.</p>
+    </a>
+    <a class="card" href="reports/juez/index.html">
+      <span>Informe</span>
+      <strong>Alucinaciones</strong>
+      <p>Un juez local divide cada respuesta en afirmaciones y comprueba el contexto.</p>
+    </a>
+  </div>
+
+  <h2>Qué encontró</h2>
+  <ul>
+    <li>La recuperación está saturada en este corpus: todas las configuraciones alcanzan recall@k 100 % y MRR 85 %.</li>
+    <li><code>qwen2.5-coder:7b</code> con <code>k=6</code> logra el mejor F1 (43.1 %), pero su p95 es 24.3 s.</li>
+    <li><code>llama3.1:8b</code> con <code>k=4</code> ofrece 36.2 % de F1 con p95 de 8.8 s: mejor opción interactiva.</li>
+    <li>El prompt <code>conciso</code> sube el F1 a 50.5 % y la cobertura de citas al 100 %.</li>
+    <li>El juez marca un 20 % de afirmaciones sin respaldo: 1 de cada 5.</li>
+  </ul>
+
+  <footer>
+    <p>
+      Código y resultados: <a href="https://github.com/iMatthewn/evaluacion-rag">github.com/iMatthewn/evaluacion-rag</a>.
+      Los informes se generan desde <code>sweep.json</code>; esta página solo enlaza artefactos versionados.
+    </p>
+    <p>MIT · 2026 · Matias Caceres</p>
+  </footer>
+</main>
+</body>
+</html>

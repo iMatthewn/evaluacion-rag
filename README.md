@@ -12,6 +12,8 @@ Este es el **Proyecto 2** del portafolio. Reutiliza el Proyecto 1
 ([`asistente-rag`](https://github.com/iMatthewn/asistente-rag)) como librería y le
 añade la capa de experimentación.
 
+**Demo pública:** [imatthewn.github.io/evaluacion-rag](https://imatthewn.github.io/evaluacion-rag/)
+
 ## El problema
 
 Construir un RAG es fácil. Saber si el cambio que acabas de hacer lo mejoró, no.
@@ -226,6 +228,10 @@ uv run evaluacion-rag comparar --datos reports/principal/sweep.json --metrica la
 
 ### Demo
 
+La versión publicada está en
+[imatthewn.github.io/evaluacion-rag](https://imatthewn.github.io/evaluacion-rag/).
+Para abrir la demo interactiva en local:
+
 ```bash
 uv run streamlit run app_streamlit.py
 ```
@@ -279,8 +285,8 @@ uv run pytest --cov=evaluacion_rag --cov-report=term-missing
   razonamiento: con `max_tokens=512` agota el presupuesto pensando y devuelve texto
   vacío o agota el tiempo. Queda documentado como candidato para una ejecución con
   más presupuesto.
-- La demo pública y el GIF de dos minutos siguen pendientes. La demo local funciona
-  con un comando.
+- La demo interactiva de Streamlit y el GIF de dos minutos siguen pendientes. El
+  informe principal ya está publicado como página estática en GitHub Pages.
 - Los modelos locales no permiten comparar coste real por token; el campo de coste
   se ejercita con la configuración de OpenRouter.
 
